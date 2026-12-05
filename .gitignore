@@ -1,0 +1,19 @@
+# 環境変数ファイル（機密情報を含むため絶対にコミットしない）
+.env
+.env.*
+!.env.example
+
+# 依存パッケージおよびビルド成果物
+node_modules/
+dist/
+coverage/
+
+# 録音出力および一時音声ファイル
+recordings/
+*.wav
+*.pcm
+*.log
+
+# OS・エディタ生成ファイル
+.DS_Store
+Thumbs.db
